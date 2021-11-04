@@ -26,7 +26,7 @@ Inicia la interfaz del robot y el editor del estado del robot:
 ros2 launch turtlebot3_bringup robot.launch.py
 ```
 En este paso he obtenido el siguiente error:
-![](https://github.com/irenebm/tfg_multirobot_evolucion/blob/main/wiki/test_slamerror.png)
+![](https://github.com/irenebm/tfg_multirobot_evolucion/blob/main/wiki/test_slamerror.png)  
 Lanzamos nav2:
 ```
 ros2 launch nav2_bringup navigation_launch.py
