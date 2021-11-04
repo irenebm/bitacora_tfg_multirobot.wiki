@@ -49,7 +49,7 @@ rosdep install -i --from-path src --rosdistro foxy -y
 ```
 Añadimos a bashrc:
 ```
-source /home/$usuario/ros2_ws/install/setup.bash
+source /home/irenebm/ros2_ws/install/setup.bash
 ```
 Compilamos:
 ```
