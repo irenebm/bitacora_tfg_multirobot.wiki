@@ -52,6 +52,8 @@ source /home/irenebm/ros2_ws/install/setup.bash
 Compilamos:
 ```
 colcon build
+```
  o 
+```
 colcon build --symlink-install
 ```
