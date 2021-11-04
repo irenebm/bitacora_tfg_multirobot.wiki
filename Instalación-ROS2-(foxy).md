@@ -15,7 +15,7 @@ sudo apt install ros-foxy-desktop
 sudo apt install ros-foxy-ros-base
 ```
 ## Configuramos el entorno:
-[Página de configuración](https://docs.ros.org/en/foxy/Tutorials/Configuring-ROS2-Environment.html)
+[Página de configuración](https://docs.ros.org/en/foxy/Tutorials/Configuring-ROS2-Environment.html)  
 Añadimos en bashrc:
 ```
 source /opt/ros/foxy/setup.bash
