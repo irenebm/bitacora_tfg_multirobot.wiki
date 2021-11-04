@@ -57,6 +57,6 @@ Guardamos el mapa:
 ros2 run nav2_map_server map_saver_cli -f ~/map
 ```
 ## Ejecución
-![](https://github.com/irenebm/tfg_multirobot_evolucion/blob/main/wiki/test_firstslam.mp4)
+
 Obtenemos el siguiente mapa:
 ![](https://github.com/irenebm/tfg_multirobot_evolucion/blob/main/wiki/map.pgm)
