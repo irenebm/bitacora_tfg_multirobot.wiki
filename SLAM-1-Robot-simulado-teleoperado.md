@@ -59,4 +59,4 @@ ros2 run nav2_map_server map_saver_cli -f ~/map
 ## Ejecución
 
 Obtenemos el siguiente mapa:
-![](https://github.com/irenebm/tfg_multirobot_evolucion/blob/main/wiki/map.pgm)
+![](https://github.com/irenebm/tfg_multirobot_evolucion/blob/main/wiki/map.png)
