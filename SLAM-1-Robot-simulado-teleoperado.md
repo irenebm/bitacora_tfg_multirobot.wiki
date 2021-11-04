@@ -1,4 +1,5 @@
-[Tutorial](https://navigation.ros.org/tutorials/docs/navigation2_with_slam.html)  
+# [Tutorial](https://navigation.ros.org/tutorials/docs/navigation2_with_slam.html)  
+## Requerimientos
 Instalamos slam:
 ```
 sudo apt install ros-foxy-slam-toolbox
@@ -17,3 +18,4 @@ ros2 launch nav2_bringup tb3_simulation_launch.py
 ```
 Y obtenemos:
 ![](https://github.com/irenebm/tfg_multirobot_evolucion/blob/main/wiki/test_nav2turtlebot3.png)
+## Pasos
