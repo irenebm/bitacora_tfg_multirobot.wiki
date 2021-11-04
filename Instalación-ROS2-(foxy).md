@@ -20,13 +20,11 @@ Añadimos en bashrc:
 ```
 source /opt/ros/foxy/setup.bash
 ```
-Instalamos colcon:
-[Página de instalación](https://docs.ros.org/en/foxy/Tutorials/Colcon-Tutorial.html)
+[Instalamos colcon](https://docs.ros.org/en/foxy/Tutorials/Colcon-Tutorial.html)
 ```
 sudo apt install python3-colcon-common-extensions
 ```
-Instalamos rosdep:
-[Página de instalación](https://wiki.ros.org/rosdep#Installing_rosdep)
+[Instalamos rosdep](https://wiki.ros.org/rosdep#Installing_rosdep)
 ```
 sudo apt-get install python3-rosdep
 sudo rosdep init
