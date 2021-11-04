@@ -1,4 +1,4 @@
-Instalamos ROS2:
+## Instalamos ROS2:
 [Pagina de instalación](https://docs.ros.org/en/foxy/Installation/Ubuntu-Install-Debians.html)
 ```
 locale
@@ -14,7 +14,7 @@ sudo apt update
 sudo apt install ros-foxy-desktop
 sudo apt install ros-foxy-ros-base
 ```
-Configuramos el entorno:
+## Configuramos el entorno:
 [Página de configuración](https://docs.ros.org/en/foxy/Tutorials/Configuring-ROS2-Environment.html)
 Añadimos en bashrc:
 ```
@@ -32,7 +32,7 @@ sudo apt-get install python3-rosdep
 sudo rosdep init
 rosdep update
 ```
-Creamos el espacio de trabajo:
+## Creamos el espacio de trabajo:
 [Página de creación del workspace](https://docs.ros.org/en/foxy/Tutorials/Workspace/Creating-A-Workspace.html)
 ```
 mkdir -p ~/ros2_ws/src
@@ -49,9 +49,9 @@ rosdep install -i --from-path src --rosdistro foxy -y
 ```
 Añadimos a bashrc:
 ```
-source /home/irenebm/ros2_ws/install/setup.bash
+source /home/$usuario/ros2_ws/install/setup.bash
 ```
 Compilamos:
 ```
-colcon build / colcon build --symlink-install
+colcon build o colcon build --symlink-install
 ```
