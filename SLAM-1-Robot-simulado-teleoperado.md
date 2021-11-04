@@ -57,6 +57,6 @@ Guardamos el mapa:
 ros2 run nav2_map_server map_saver_cli -f ~/map
 ```
 ## Ejecución
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/E1SzPmoIwTw/0.jpg)](https://www.youtube.com/watch?v=E1SzPmoIwTw)
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/E1SzPmoIwTw/0.jpg)](https://www.youtube.com/watch?v=E1SzPmoIwTw)  
 Obtenemos el siguiente mapa:  
 ![](https://github.com/irenebm/tfg_multirobot_evolucion/blob/main/wiki/map.png)
