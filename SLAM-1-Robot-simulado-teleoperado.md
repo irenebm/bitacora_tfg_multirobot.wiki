@@ -25,6 +25,8 @@ Inicia la interfaz del robot y el editor del estado del robot:
 ```
 ros2 launch turtlebot3_bringup robot.launch.py
 ```
+En este paso he obtenido el siguiente error:
+![](https://github.com/irenebm/tfg_multirobot_evolucion/blob/main/wiki/test_slamerror.png)
 Lanzamos nav2:
 ```
 ros2 launch nav2_bringup navigation_launch.py
@@ -50,3 +52,11 @@ ros2 run nav2_map_server map_saver_cli -f ~/map
 ```
 ros2 launch nav2_bringup tb3_simulation_launch.py slam:=True
 ```
+Guardamos el mapa:
+```
+ros2 run nav2_map_server map_saver_cli -f ~/map
+```
+## Ejecución
+![](https://github.com/irenebm/tfg_multirobot_evolucion/blob/main/wiki/test_firstslam.mp4)
+Obtenemos el siguiente mapa:
+![](https://github.com/irenebm/tfg_multirobot_evolucion/blob/main/wiki/map.pgm)
