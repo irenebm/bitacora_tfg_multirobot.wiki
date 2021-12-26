@@ -13,7 +13,7 @@ Teniendo esto el siguiente paso es que el robot elija uno de estos puntos fronte
 
 * check_pf: similar a nuestro nodo previo, border_points, localiza los puntos frontera y los publica como MarkerArray, para poder visualizarlos en rviz, y como PoseArray, para que los demás nodos puedan suscribitse y conocer sus valores.
 * Explorer
-> - Explored
-> - SelectPF
+> - Explored: se suscribe a los puntos que publica el nodo check_pf para comprobar si siguen existiendo puntos frontera. Si siguen existiendo devuelve SUCCESS para que el robot se siga moviendo a ellos, si no, devuelve FAILURE para que el programa termine.
+> - SelectPF: se suscribe a los puntos que publica el nodo check_pf y a la posición del robot. Teniendo esto elige el punto frontera mas lejano al robot para pasarselo al nodo move como goal por puertos.
 > - Move: mediante la acción navigate_to_pose, se mueve al punto goal que le pasa por puertos el nodo SelectPF.
-* patrolling_main
+* patrolling_main: se encarga de la ejecución del behavior tree.
