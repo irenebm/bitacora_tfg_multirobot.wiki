@@ -13,6 +13,6 @@ Teniendo esto el siguiente paso es que el robot elija uno de estos puntos fronte
 
 * check_pf
 * Explorer
-> * Explored
-> * SelectPF
-> * Move
+ * Explored
+ * SelectPF
+ * Move
