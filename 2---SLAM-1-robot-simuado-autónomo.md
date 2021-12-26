@@ -10,3 +10,9 @@ El robot se mueve a las posiciones que le mandamos en rviz, no autónomamente, p
 Teniendo esto el siguiente paso es que el robot elija uno de estos puntos frontera y se vaya moviendo hacia ellos. Para conseguirlo he organizado el software como podemos ver en la siguiente imagen:
 
 ![](https://github.com/irenebm/tfg_multirobot_evolucion/blob/main/wiki/bloques2.png)  
+
+* check_pf
+* Explorer
+> * Explored
+> * SelectPF
+> * Move
