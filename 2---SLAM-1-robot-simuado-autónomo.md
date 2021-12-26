@@ -16,3 +16,4 @@ Teniendo esto el siguiente paso es que el robot elija uno de estos puntos fronte
 > - Explored
 > - SelectPF
 > - Move: mediante la acción navigate_to_pose, se mueve al punto goal que le pasa por puertos el nodo SelectPF.
+* patrolling_main
