@@ -11,7 +11,7 @@ Teniendo esto el siguiente paso es que el robot elija uno de estos puntos fronte
 
 ![](https://github.com/irenebm/tfg_multirobot_evolucion/blob/main/wiki/bloques2.png)  
 
-* check_pf
+* check_pf: similar a nuestro nodo previo, border_points, localiza los puntos frontera y los publica como MarkerArray, para poder visualizarlos en rviz, y como PoseArray, para que los demás nodos puedan suscribitse y conocer sus valores.
 * Explorer
 > - Explored
 > - SelectPF
