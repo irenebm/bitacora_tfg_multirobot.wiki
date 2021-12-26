@@ -6,3 +6,6 @@ Comienzo creando un nodo que encuentre los puntos límite del mapa, es decir, lo
 [![](https://img.youtube.com/vi/8fjsNyxSius/0.jpg)](https://www.youtube.com/watch?v=8fjsNyxSius)  
 
 El robot se mueve a las posiciones que le mandamos en rviz, no autónomamente, pero podemos apreciar como los puntos frontera se van actualizando según se va moviendo.
+
+Teniendo esto el siguiente paso es que el robot elija uno de estos puntos frontera y se vaya moviendo hacia ellos. Para conseguirlo he organizado el software como podemos ver en la siguiente imagen:
+![](https://github.com/irenebm/tfg_multirobot_evolucion/blob/main/wiki/bloques2.png)  
