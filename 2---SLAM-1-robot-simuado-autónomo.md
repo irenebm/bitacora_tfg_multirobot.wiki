@@ -5,4 +5,4 @@ Comienzo creando un nodo que encuentre los puntos límite del mapa, es decir, lo
 
 [![](https://img.youtube.com/vi/8fjsNyxSius/0.jpg)](https://www.youtube.com/watch?v=8fjsNyxSius)  
 
-El robot se mueve a las posiciones que le mandamos en rviz pero podemos apreciar como los puntos frontera se van actualizando según se va moviendo.
+El robot se mueve a las posiciones que le mandamos en rviz, no autónomamente, pero podemos apreciar como los puntos frontera se van actualizando según se va moviendo.
