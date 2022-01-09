@@ -17,3 +17,7 @@ Teniendo esto el siguiente paso es que el robot elija uno de estos puntos fronte
 > - SelectPF: se suscribe a los puntos que publica el nodo check_pf y a la posición del robot. Teniendo esto, elije el punto frontera más lejano al robot para pasárselo al nodo move como goal por puertos.
 > - Move: mediante la acción navigate_to_pose, se mueve al punto goal que le pasa por puertos el nodo SelectPF.
 * patrolling_main: se encarga de la ejecución del behavior tree.
+
+Con este planteamiento obtenemos lo siguiente:
+
+[![](https://img.youtube.com/vi/TnXAI_2YebU/0.jpg)](https://www.youtube.com/watch?v=TnXAI_2YebU)  
