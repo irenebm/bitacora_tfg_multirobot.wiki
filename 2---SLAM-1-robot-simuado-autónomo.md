@@ -20,4 +20,10 @@ Teniendo esto el siguiente paso es que el robot elija uno de estos puntos fronte
 
 Con este planteamiento obtenemos lo siguiente:
 
+```
+ros2 launch nav2_bringup tb3_simulation_launch.py slam:=True
+ros2 run multi_nav2 check_pf 
+ros2 run multi_nav2 patrolling_main 
+```
+
 [![](https://img.youtube.com/vi/TnXAI_2YebU/0.jpg)](https://www.youtube.com/watch?v=TnXAI_2YebU)  
