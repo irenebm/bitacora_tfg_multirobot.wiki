@@ -18,12 +18,14 @@ Teniendo esto el siguiente paso es que el robot elija uno de estos puntos fronte
 > - Move: mediante la acción navigate_to_pose, se mueve al punto goal que le pasa por puertos el nodo SelectPF.
 * patrolling_main: se encarga de la ejecución del behavior tree.
 
-Con este planteamiento obtenemos lo siguiente:
+Con este planteamiento ejecutamos lo siguiente:
 
 ```
 ros2 launch nav2_bringup tb3_simulation_launch.py slam:=True
 ros2 run multi_nav2 check_pf 
 ros2 run multi_nav2 patrolling_main 
 ```
+
+y obtenemos:
 
 [![](https://img.youtube.com/vi/TnXAI_2YebU/0.jpg)](https://www.youtube.com/watch?v=TnXAI_2YebU)  
