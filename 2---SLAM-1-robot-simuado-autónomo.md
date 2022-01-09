@@ -7,7 +7,7 @@ Para probarlo, necesitamos ejecutar:
 
 ```
 ros2 launch nav2_bringup tb3_simulation_launch.py slam:=True
-ros2 run multi_nav2 check_pf 
+ros2 run multi_nav2 border_points 
 ```
 
 Con este nodo obtengo el siguiente resultado:
