@@ -37,4 +37,9 @@ ros2 run multi_nav2 patrolling_main
 
 y obtenemos:
 
-[![](https://img.youtube.com/vi/TnXAI_2YebU/0.jpg)](https://www.youtube.com/watch?v=TnXAI_2YebU)  
+[![](https://img.youtube.com/vi/TnXAI_2YebU/0.jpg)](https://www.youtube.com/watch?v=TnXAI_2YebU) 
+
+TODO
+
+[![](https://img.youtube.com/vi/r6fh2iz8o88/0.jpg)](https://youtu.be/r6fh2iz8o88)
+ 
