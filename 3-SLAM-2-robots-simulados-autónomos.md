@@ -15,5 +15,6 @@ rviz2 -d src/m-explore-ros2/map_merge/launch/map_merge.rviz
 ros2 launch multi_nav2 check_pf_launch.py 
 ros2 launch multi_nav2 multi_robot_patrol.py
 ```
- 
+ TODO
+![](https://github.com/irenebm/bitacora_tfg_multirobot/blob/main/wiki/border_points_w_map_.png)
 [![](https://img.youtube.com/vi/V5DHwIdyzVM/0.jpg)](https://youtu.be/V5DHwIdyzVM)
