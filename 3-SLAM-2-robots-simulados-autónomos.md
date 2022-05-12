@@ -18,5 +18,6 @@ ros2 launch multi_nav2 multi_robot_patrol.py
 [![](https://img.youtube.com/vi/V5DHwIdyzVM/0.jpg)](https://youtu.be/V5DHwIdyzVM)
 
 TODO
+
 ![](https://github.com/irenebm/bitacora_tfg_multirobot/blob/main/wiki/border_points_w_map_1.png)
 ![](https://github.com/irenebm/bitacora_tfg_multirobot/blob/main/wiki/border_points_w_map_2.png)
