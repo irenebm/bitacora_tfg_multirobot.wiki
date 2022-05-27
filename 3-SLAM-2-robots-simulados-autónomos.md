@@ -1,4 +1,5 @@
 ![](https://github.com/irenebm/bitacora_tfg_multirobot/blob/main/wiki/bloques_2_robots_0.png)
+
 TODO
 ```
 ros2 launch nav2_bringup multi_tb3_simulation_launch.py slam:=True
