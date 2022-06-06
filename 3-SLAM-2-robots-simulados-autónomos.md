@@ -25,3 +25,7 @@ TODO
 
 ![](https://github.com/irenebm/bitacora_tfg_multirobot/blob/main/wiki/border_points_w_map_1.png)
 ![](https://github.com/irenebm/bitacora_tfg_multirobot/blob/main/wiki/border_points_w_map_2.png)
+
+TODO
+
+![](https://github.com/irenebm/bitacora_tfg_multirobot/blob/main/wiki/bloques_2_robots_2.png)
